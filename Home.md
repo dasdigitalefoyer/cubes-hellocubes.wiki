@@ -104,4 +104,4 @@ Overall, `CubeWindow` manages the visibility and content of a cube window within
 
 ---
 
-Look into the main documentation (https://github.com/dasdigitalefoyer/cubes-documentation) for more information about app development and deployment on the cubes.
+Look into the main documentation (https://github.com/dasdigitalefoyer/cubes-documentation/wiki) for more information about app development and deployment on the cubes.
